@@ -1,1 +1,1 @@
-Welcome to the blyncd wiki!
+[[https://github.com/jons/blyncd/blob/master/VSBA.jpg|alt=VSBA]]
